@@ -1,0 +1,10 @@
+{
+	"id": "quran-recitation-tracker",
+	"name": "Quran Recitation Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "1.8.0",
+	"description": "Track daily Quran recitation by page or surah with a khatm progress map, goals, streaks and reports. Persian interface, data stored in your own notes.",
+	"author": "HoseinTanha",
+	"authorUrl": "https://github.com/tanhahoseine-stack",
+	"isDesktopOnly": false
+}
