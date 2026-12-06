@@ -139,3 +139,42 @@
 .qn-settings .setting-item-info{text-align:right}
 .qn [data-hide="1"]{display:none !important}
 .qn button:focus-visible,.qn input:focus-visible,.qn select:focus-visible{outline:2px solid var(--interactive-accent);outline-offset:2px}
+
+/* ---- تب‌های اصلی: ثبت تلاوت | گزارش پایان روز ---- */
+.qn-mt{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;border:1px solid var(--gold);background:var(--background-primary)}
+.qn-mtb{cursor:pointer;border:none;border-radius:0;background:transparent;box-shadow:none;height:auto;padding:8px 10px;font-size:.9em;color:var(--text-muted)}
+.qn-mtb:hover{background:rgba(201,162,74,.12)}
+.qn-mtb.on,.qn-mtb.on:hover{background:linear-gradient(135deg,var(--g2),var(--g3));color:#fff;font-weight:700}
+.qn-pane{display:flex;flex-direction:column;gap:12px}
+
+/* ---- رتبه‌ی تلاوت ---- */
+.qn-chip2.tier{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3b2d06;font-weight:700}
+.qn-tbanner{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--background-primary);border:1px dashed var(--track)}
+.qn-tbanner.on{border:1px solid var(--gold);background:linear-gradient(135deg,rgba(236,210,138,.2),transparent)}
+.qn-ticon{font-size:2em;line-height:1}
+.qn-tmain{display:flex;flex-direction:column;gap:2px}
+.qn-tmain b{font-size:1.2em;color:var(--g2)}
+.theme-dark .qn-tmain b{color:var(--gold2)}
+.qn-tmain span{font-size:.82em;color:var(--text-muted)}
+.qn-lad{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+@media (max-width:640px){.qn-lad{grid-template-columns:repeat(4,1fr)}}
+.qn-rk{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px;border-radius:12px;background:var(--background-primary);border:1px solid transparent;opacity:.5;text-align:center}
+.qn-rk span{font-size:1.2em}
+.qn-rk b{font-size:.78em}
+.qn-rk small{font-size:.65em;color:var(--text-muted)}
+.qn-rk.got{opacity:1;border-color:rgba(201,162,74,.5)}
+.qn-rk.cur{opacity:1;border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,162,74,.35)}
+
+/* ---- سایدبار (ثبت سریع) ---- */
+.qn-host-side{padding:6px 8px}
+.qn-compact{gap:10px;margin:0}
+.qn-compact .qn-sec{padding:12px;border-radius:14px}
+.qn-compact .qn-grid{grid-template-columns:1fr 1fr}
+.qn-compact .qn-quick{grid-column:1 / -1}
+.qn-compact .qn-act{flex-direction:column;align-items:stretch}
+.qn-compact .qn-act button{width:100%}
+.qn-compact .qn-day{max-width:100%}
+.qn-compact .qn-mtb{padding:7px 4px;font-size:.82em}
+.qn-compact .qn-m{padding:5px 10px}
+.qn-pill{display:inline-block;white-space:nowrap}
+.qn-compact .qn-q{line-height:2}
